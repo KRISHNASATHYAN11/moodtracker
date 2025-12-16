@@ -1,0 +1,58 @@
+{
+  "mood": [
+    {
+      "id": "17f7",
+      "mood": "😊",
+      "note": "happy",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "f477",
+      "mood": "😉",
+      "note": "thrilled",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "294f",
+      "mood": "😂",
+      "note": "funny day went to outing",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "1f06",
+      "mood": "😖",
+      "note": "have a test today",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "d7f6",
+      "mood": "😕",
+      "note": "have task today",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "5289",
+      "mood": "😉",
+      "note": "going for a date",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "7b44",
+      "mood": "😕",
+      "note": "escaped ",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "7c8b",
+      "mood": "🤫",
+      "note": "silent treatment",
+      "date": "2025-12-16"
+    },
+    {
+      "id": "34a8",
+      "mood": "🤫",
+      "note": "silent treatment",
+      "date": "2025-12-16"
+    }
+  ]
+}
